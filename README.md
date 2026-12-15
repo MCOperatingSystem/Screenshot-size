@@ -14,7 +14,7 @@ The world is rendered off-screen at the size you ask for, so the HUD, hotbar and
 | `/hiresshot default` | Show the default size |
 | `/hiresshot max` | Show the largest size your GPU can render |
 
-**F9** (rebindable under *Controls → Hi-Res Screenshots*) takes a screenshot at the default size (3840×2160 out of the box).
+**F9** (rebindable under *Controls → Hi-Res Screenshots*) takes a screenshot at the default size (3840×2160 out of the box). With [Mod Menu](https://modrinth.com/mod/modmenu) installed, the settings button next to Hi-Res Screenshots lets you change that size, with 1080p/1440p/4K/8K presets.
 
 `supersampling` (1–8) renders at N× the size and averages it down, for smoother edges. The rendered size (size × supersampling) can't exceed your GPU's maximum texture size per side, usually 16384 or 32768.
 

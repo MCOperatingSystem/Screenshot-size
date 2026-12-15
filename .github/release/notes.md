@@ -3,7 +3,7 @@ For **Minecraft 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 and 26.4** (Fabric). E
 Take screenshots at any resolution, independent of your window size. Only the world is rendered, so the HUD and hotbar are never in the shot.
 
 - `/hiresshot <width> <height> [supersampling]` takes a screenshot at that size
-- **F9** takes one at the default size (3840×2160 out of the box, change it with `/hiresshot default <width> <height> [supersampling]`)
+- **F9** takes one at the default size (3840×2160 out of the box, change it with `/hiresshot default <width> <height> [supersampling]` or the settings button in Mod Menu)
 - `/hiresshot max` shows the largest size your GPU can render
 
 **Requires:** Fabric Loader 0.20.1+, Fabric API, Java 21 (1.21.11) or 25 (26.x).

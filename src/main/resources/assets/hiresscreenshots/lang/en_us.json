@@ -7,5 +7,11 @@
 	"hiresscreenshots.error.size": "Width and height must be at least 1",
 	"hiresscreenshots.error.samples": "Supersampling must be between 1 and %s",
 	"hiresscreenshots.error.too_big": "%sx%s is bigger than your GPU allows (max %s per side, including supersampling)",
-	"hiresscreenshots.error.no_world": "Join a world first"
+	"hiresscreenshots.error.no_world": "Join a world first",
+	"hiresscreenshots.settings": "Hi-Res Screenshots",
+	"hiresscreenshots.settings.width": "Width",
+	"hiresscreenshots.settings.height": "Height",
+	"hiresscreenshots.settings.samples": "Supersampling",
+	"hiresscreenshots.settings.samples.off": "Off",
+	"hiresscreenshots.settings.hint": "F9 takes screenshots at this size."
 }
